@@ -367,8 +367,8 @@ namespace ConsoleApp1
 {
 
     Uri site = new Uri("https://gsoftek1.sharepoint.com/sites/StateofMI");
-    string user = "goutamk@gsoftek1.onmicrosoft.com";
-    string pwd = "Apria#@!123";
+    string user = "";
+    string pwd = "";
     string result;
     using (var authenticationManager = new AuthManager())
     {
